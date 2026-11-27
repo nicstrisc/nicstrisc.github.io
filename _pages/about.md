@@ -8,10 +8,30 @@ redirect_from:
   - /about.html
 ---
 
+
+Open Positions
+------
+I currently do not have funding for new PhD or Postdoc positions. \
+New positions will be advertised in due time, and applications will be accepted only through the [UT Job Portal](https://utwentecareers.nl/en/vacancies/?type=WP&category=PR,PP). \
+**Please note that _I am not answering to unsolicited requests_ to join my group on fully-funded positions - apologies.**
+
+
 About me
 ------
-I am an Associate Professor at the University of Twente (Netherlands), with the [Data management and Biometrics](https://www.utwente.nl/en/eemcs/dmb/) group and an __NWO VIDI Laureate__. Before, I was Assistant Professor at University of Twente and a postdoctoral research at the University of Groningen (Netherlands) in the [Intelligent Systems group](https://www.cs.rug.nl/is/), where I worked on the [H2020 TrimBot2020 project](http://trimbot2020.webhosting.rug.nl/) to realize the first outdoor gardening robot. I obtained a PhD cum laude from the University of Groningen and the University of Salerno (Italy), and the BSc and MSc degree in Computer Engineering from the University of Salerno, both cum laude. I have been General Co-chair of the series of international conferences on [Applications of Intelligent Systems](http://appis.webhosting.rug.nl/2023/) (APPIS 2018, 2019, 2020, 2022, 2023). \
-I am currently Associate Editor for Pattern Recognition (Elsevier) and member of the Editorial Board of Neural Computing and Applications (Springer). I served as Area Chair for NeurIPS 2024 and 2025. 
+I am an Associate Professor at the University of Twente (Netherlands), with the [Data management and Biometrics](https://www.utwente.nl/en/eemcs/dmb/) group and an __NWO VIDI Laureate__. 
+
+Before, I was Assistant Professor at University of Twente and a postdoctoral research at the University of Groningen (Netherlands) in the [Intelligent Systems group](https://www.cs.rug.nl/is/), where I worked on the [H2020 TrimBot2020 project](http://trimbot2020.webhosting.rug.nl/) to realize the first outdoor gardening robot. I obtained a PhD cum laude from the University of Groningen and the University of Salerno (Italy), and the BSc and MSc degree in Computer Engineering from the University of Salerno, both cum laude. I have been General Co-chair of the series of international conferences on [Applications of Intelligent Systems](http://appis.webhosting.rug.nl/2023/) (APPIS 2018, 2019, 2020, 2022, 2023). 
+
+I am currently Associate Editor for Pattern Recognition (Elsevier) and member of the Editorial Board of Neural Computing and Applications (Springer). I served in Area Chair roles for major AI conferences, including CVPR (Lead AC, 2027), NeurIPS and ICLR. 
+
+Awards
+------
+- NWO VIDI personal grant (2025, 850K EUR to build my research group)
+- Top Area Chair for NeurIPS 2026
+- Outstanding Reviewer for ECCV 2026
+- Outstanding Reviewer for ICCV 2025
+- Top Reviewer for NeurIPS 2023
+- Best paper award at VIPImage 2025
 
 Research
 ------
@@ -21,7 +41,9 @@ More on research [here](/research/)
 
 Latest News
 ------
-Sep 2026 - I will be Area Chair for CVPR 2027 \
+Oct 2026 - Two papers accepted at WACV 2027 (main authors are Melissa Tijink for one paper, and Mei Vaish and Meelad Dashi sharing 1st authorship on the other paper) \
+Oct 2026 - I was awared _Top Area Chair_ for NeurIPS 2026 \
+Sep 2026 - I will be Lead Area Chair for CVPR 2027 \
 Sep 2026 - I will be Area Chair for ICRL 2027 \
 Sep 2026 - Camilla Spingola has joined my team and the UT-CVLab as visiting PhD student from University of Salerno - welcome Camilla! \
 Aug 2026 - Elman Ghazaei has joined my team as PhD student on the ReVision project \
