@@ -7,7 +7,11 @@ author_profile: true
 
 2026
 ------
-Sep 2026 - I will be Area Chair for CVPR 2027 \
+Dec 2026 - Mattia Marseglia has joined my team and the UT-CVLab as visiting PhD student from University of Salerno \
+Nov 2026 - Lorenzo Orsingher has joined my team as PhD student on the ReVision project \
+Oct 2026 - Two papers accepted at WACV 2027 (main authors are Melissa Tijink for one paper, and Mei Vaish and Meelad Dashi sharing 1st authorship on the other paper) \
+Oct 2026 - I was awared _Top Area Chair_ for NeurIPS 2026 \
+Sep 2026 - I will be Lead Area Chair for CVPR 2027 \
 Sep 2026 - I will be Area Chair for ICRL 2027 \
 Sep 2026 - Camilla Spingola has joined my team and the UT-CVLab as visiting PhD student from University of Salerno - welcome Camilla! \
 Aug 2026 - Elman Ghazaei has joined my team as PhD student on the ReVision project \
@@ -20,7 +24,7 @@ May 2026 - I gave an invited talk at Delft University of Technology, hosted by D
 Apr 2026 - The first edition of the Foundation Models course (coordinated by me) at the University of Twente started \
 Mar 2026 - I will be Area Chair for NeurIPS 2026 \
 Mar 2026 - Sven Dummer defended his PhD. Congratulations Dr. Sven! \
-Mar 2026 - My former PhD student Shunxin Wang won a Marie Skłodowska-Curie Postdoctoral Fellowship - congrats Shunxin! \
+Mar 2026 - My former PhD student Shunxin Wang won a Marie Skłodowska-Curie Postdoctoral Fellowship - congrats Shunxin!
 
 
 2025
